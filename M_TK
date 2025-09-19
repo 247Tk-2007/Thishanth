@@ -1,2 +1,6 @@
-git config --global 24Tk-2007
-git config --global 25ec247@rmkec.ac.in
+#include <stdio.h>
+
+int main() {
+    printf("Hello, world!\n");
+    return 0;
+}
